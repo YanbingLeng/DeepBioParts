@@ -227,8 +227,7 @@ Three processed MPRA sequence/activity datasets are included in
 
 Each file contains `sequence` and experimentally measured `activity`. See
 [`data/mpra/README.md`](data/mpra/README.md) for activity scales and data-use
-details. These datasets were used in model development and are not independent
-held-out test sets.
+details.
 
 For example, predict RBS activity using the released weights:
 
@@ -240,8 +239,7 @@ python scripts/predict.py \
 ```
 
 This public release provides MPRA datasets, pretrained-model inference,
-sequence analysis, and the iterative library-design pipeline. Model training
-and fine-tuning scripts are not included.
+sequence analysis, and the iterative library-design pipeline.
 
 ## Citation
 
